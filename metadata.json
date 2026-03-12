@@ -1,0 +1,5 @@
+{
+  "name": "Markdown Social Card Generator",
+  "description": "A tool to convert Markdown text into beautiful, paginated social media cards with syntax highlighting and LaTeX support.",
+  "requestFramePermissions": []
+}
